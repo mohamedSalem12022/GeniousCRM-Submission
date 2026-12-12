@@ -31,7 +31,8 @@ class SearchController extends Controller
      */
     public function search(Request $request): JsonResponse
     {
-        $q = trim($request->get('q', ''));
+        $validated = $request->validate(['q' => ['nullable', 'string', 'max:255']]);
+        $q = trim($validated['q'] ?? '');
 
         if (mb_strlen($q) < 2) {
             return response()->json(['contacts' => [], 'leads' => [], 'deals' => []]);

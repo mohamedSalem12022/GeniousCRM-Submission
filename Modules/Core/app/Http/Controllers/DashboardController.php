@@ -30,20 +30,28 @@ class DashboardController extends Controller
      */
     public function index(Request $request): Response
     {
+        $today = now()->startOfDay();
+        $tomorrow = $today->copy()->addDay()->toDateString();
+        $endOfWindow = $today->copy()->addDays(8)->toDateString();
+
+        $leads = Lead::whereNotIn('status', ['converted', 'lost'])
+            ->selectRaw('COUNT(*) AS active, COUNT(CASE WHEN follow_up_date < ? THEN 1 END) AS due', [$tomorrow])
+            ->first();
+
+        $deals = Deal::whereNotIn('stage', ['won', 'lost'])
+            ->selectRaw(
+                'COUNT(*) AS active, COUNT(CASE WHEN expected_closing_date >= ? AND expected_closing_date < ? THEN 1 END) AS closing',
+                [$today->toDateString(), $endOfWindow],
+            )
+            ->first();
+
         $stats = [
-            'contacts'           => Contact::count(),
-            'leads'              => Lead::whereNotIn('status', ['converted', 'lost'])->count(),
-            'deals'              => Deal::whereNotIn('stage', ['won', 'lost'])->count(),
-            'tasks'              => Task::whereIn('status', ['pending', 'in_progress'])->count(),
-            'follow_up_due'      => Lead::whereNotIn('status', ['converted', 'lost'])
-                                        ->whereNotNull('follow_up_date')
-                                        ->whereDate('follow_up_date', '<=', now()->toDateString())
-                                        ->count(),
-            'closing_this_week'  => Deal::whereNotIn('stage', ['won', 'lost'])
-                                        ->whereNotNull('expected_closing_date')
-                                        ->whereDate('expected_closing_date', '>=', now()->toDateString())
-                                        ->whereDate('expected_closing_date', '<=', now()->addDays(7)->toDateString())
-                                        ->count(),
+            'contacts'          => Contact::count(),
+            'leads'             => (int) $leads->active,
+            'deals'             => (int) $deals->active,
+            'tasks'             => Task::whereIn('status', ['pending', 'in_progress'])->count(),
+            'follow_up_due'     => (int) $leads->due,
+            'closing_this_week' => (int) $deals->closing,
         ];
 
         return Inertia::render('Core/Dashboard', [
