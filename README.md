@@ -63,7 +63,7 @@ Modules/
 
 ### Requirements
 
-- PHP 8.2+
+- PHP 8.4 or 8.5 with Fileinfo and PDO (according to the current Composer lockfile)
 - Composer 2
 - Node.js 20+ and npm
 - MySQL 8 (or MariaDB 10.6+)
@@ -72,14 +72,15 @@ Modules/
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/xgenious/mini-crm.git
-cd mini-crm
+git clone https://github.com/XgeniousLLC/geniousCRM.git
+cd geniousCRM
 
-# 2. Install PHP dependencies
+# 2. Create the cache directory on a fresh checkout and install PHP dependencies
+mkdir -p bootstrap/cache
 composer install
 
 # 3. Install JS dependencies
-npm install
+npm ci
 
 # 4. Copy and configure environment
 cp .env.example .env
@@ -257,3 +258,9 @@ MIT — Free to use, modify, and distribute.
 Copyright (c) 2025 [Xgenious](https://xgenious.com)
 
 See [LICENSE](LICENSE) for the full text.
+
+## Assignment audit
+
+This checkout preserves the upstream Git history and records the scoped engineering audit in [docs/IMPROVEMENTS.md](docs/IMPROVEMENTS.md). The five pinned review skills are in `.claude/skills`.
+
+For an isolated local setup, create an empty `database/database.sqlite`, set `DB_CONNECTION=sqlite` in your local `.env` and remove any explicit `DB_DATABASE` pointing to another database. Run `php artisan migrate --seed`, `npm run build`, and `php artisan serve --host=127.0.0.1`. On Windows use `New-Item -ItemType Directory -Force bootstrap/cache` before Composer and `Copy-Item .env.example .env` in place of the Bash commands. Seeded administrator credentials are for local demonstration only. The test suite uses an in-memory SQLite database.
