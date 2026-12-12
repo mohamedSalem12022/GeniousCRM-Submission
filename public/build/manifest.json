@@ -1,6 +1,318 @@
 {
+  "Modules/Activity/resources/js/Pages/ActivityFeed.jsx": {
+    "file": "assets/ActivityFeed-ZRJE-CBm.js",
+    "name": "ActivityFeed",
+    "src": "Modules/Activity/resources/js/Pages/ActivityFeed.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Api/resources/js/Pages/ApiDocs.jsx": {
+    "file": "assets/ApiDocs-JX2wwIAa.js",
+    "name": "ApiDocs",
+    "src": "Modules/Api/resources/js/Pages/ApiDocs.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Auth/resources/js/Pages/ForgotPassword.jsx": {
+    "file": "assets/ForgotPassword-iRN7-VLq.js",
+    "name": "ForgotPassword",
+    "src": "Modules/Auth/resources/js/Pages/ForgotPassword.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "Modules/Auth/resources/js/Pages/Login.jsx": {
+    "file": "assets/Login-Bhlrf7YP.js",
+    "name": "Login",
+    "src": "Modules/Auth/resources/js/Pages/Login.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "Modules/Auth/resources/js/Pages/Register.jsx": {
+    "file": "assets/Register-0COL5Pn1.js",
+    "name": "Register",
+    "src": "Modules/Auth/resources/js/Pages/Register.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "Modules/Auth/resources/js/Pages/ResetPassword.jsx": {
+    "file": "assets/ResetPassword-z7kGuGoF.js",
+    "name": "ResetPassword",
+    "src": "Modules/Auth/resources/js/Pages/ResetPassword.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "Modules/Auth/resources/js/Pages/TwoFactor.jsx": {
+    "file": "assets/TwoFactor-CXifkZnl.js",
+    "name": "TwoFactor",
+    "src": "Modules/Auth/resources/js/Pages/TwoFactor.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "Modules/Company/resources/js/Pages/CompanyDetail.jsx": {
+    "file": "assets/CompanyDetail-CQgdUUje.js",
+    "name": "CompanyDetail",
+    "src": "Modules/Company/resources/js/Pages/CompanyDetail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Company/resources/js/Pages/CompanyList.jsx": {
+    "file": "assets/CompanyList-BWz1euWr.js",
+    "name": "CompanyList",
+    "src": "Modules/Company/resources/js/Pages/CompanyList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Contact/resources/js/Pages/ContactDetail.jsx": {
+    "file": "assets/ContactDetail-DWJeaioN.js",
+    "name": "ContactDetail",
+    "src": "Modules/Contact/resources/js/Pages/ContactDetail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js",
+      "_TaskPanel-BWDcJOkR.js"
+    ]
+  },
+  "Modules/Contact/resources/js/Pages/ContactImport.jsx": {
+    "file": "assets/ContactImport-DBdwuBcf.js",
+    "name": "ContactImport",
+    "src": "Modules/Contact/resources/js/Pages/ContactImport.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Contact/resources/js/Pages/ContactList.jsx": {
+    "file": "assets/ContactList-YgXjO4sM.js",
+    "name": "ContactList",
+    "src": "Modules/Contact/resources/js/Pages/ContactList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Contact/resources/js/Pages/ContactTrash.jsx": {
+    "file": "assets/ContactTrash-DRSNJG4Y.js",
+    "name": "ContactTrash",
+    "src": "Modules/Contact/resources/js/Pages/ContactTrash.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Core/resources/js/Pages/Dashboard.jsx": {
+    "file": "assets/Dashboard-JCaOWlRQ.js",
+    "name": "Dashboard",
+    "src": "Modules/Core/resources/js/Pages/Dashboard.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Core/resources/js/Pages/GeneralSettings.jsx": {
+    "file": "assets/GeneralSettings-ChCNU3Pu.js",
+    "name": "GeneralSettings",
+    "src": "Modules/Core/resources/js/Pages/GeneralSettings.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Core/resources/js/Pages/Onboarding.jsx": {
+    "file": "assets/Onboarding-ByUTYysY.js",
+    "name": "Onboarding",
+    "src": "Modules/Core/resources/js/Pages/Onboarding.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Core/resources/js/Pages/Profile.jsx": {
+    "file": "assets/Profile-2so7k1HH.js",
+    "name": "Profile",
+    "src": "Modules/Core/resources/js/Pages/Profile.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Core/resources/js/Pages/Trash.jsx": {
+    "file": "assets/Trash-BWw-wtqe.js",
+    "name": "Trash",
+    "src": "Modules/Core/resources/js/Pages/Trash.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Deal/resources/js/Pages/DealDetail.jsx": {
+    "file": "assets/DealDetail-BhbrVKmg.js",
+    "name": "DealDetail",
+    "src": "Modules/Deal/resources/js/Pages/DealDetail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js",
+      "_TaskPanel-BWDcJOkR.js"
+    ]
+  },
+  "Modules/Deal/resources/js/Pages/DealTrash.jsx": {
+    "file": "assets/DealTrash-CmQtYn0o.js",
+    "name": "DealTrash",
+    "src": "Modules/Deal/resources/js/Pages/DealTrash.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Deal/resources/js/Pages/Pipeline.jsx": {
+    "file": "assets/Pipeline-BxfjtSvA.js",
+    "name": "Pipeline",
+    "src": "Modules/Deal/resources/js/Pages/Pipeline.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Lead/resources/js/Pages/LeadDetail.jsx": {
+    "file": "assets/LeadDetail-BELOUd25.js",
+    "name": "LeadDetail",
+    "src": "Modules/Lead/resources/js/Pages/LeadDetail.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js",
+      "_TaskPanel-BWDcJOkR.js"
+    ]
+  },
+  "Modules/Lead/resources/js/Pages/LeadImport.jsx": {
+    "file": "assets/LeadImport-QLknRaRU.js",
+    "name": "LeadImport",
+    "src": "Modules/Lead/resources/js/Pages/LeadImport.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Lead/resources/js/Pages/LeadList.jsx": {
+    "file": "assets/LeadList-C_zy217r.js",
+    "name": "LeadList",
+    "src": "Modules/Lead/resources/js/Pages/LeadList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Lead/resources/js/Pages/LeadTrash.jsx": {
+    "file": "assets/LeadTrash-BuGFbMcU.js",
+    "name": "LeadTrash",
+    "src": "Modules/Lead/resources/js/Pages/LeadTrash.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Report/resources/js/Pages/ReportDashboard.jsx": {
+    "file": "assets/ReportDashboard-C70Jh6NG.js",
+    "name": "ReportDashboard",
+    "src": "Modules/Report/resources/js/Pages/ReportDashboard.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/Task/resources/js/Pages/MyTasks.jsx": {
+    "file": "assets/MyTasks-Bk6IPE1p.js",
+    "name": "MyTasks",
+    "src": "Modules/Task/resources/js/Pages/MyTasks.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/User/resources/js/Pages/RoleForm.jsx": {
+    "file": "assets/RoleForm-DCiQIi-e.js",
+    "name": "RoleForm",
+    "src": "Modules/User/resources/js/Pages/RoleForm.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/User/resources/js/Pages/RoleList.jsx": {
+    "file": "assets/RoleList-44LO5-SK.js",
+    "name": "RoleList",
+    "src": "Modules/User/resources/js/Pages/RoleList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "Modules/User/resources/js/Pages/UserList.jsx": {
+    "file": "assets/UserList-BAs0cjk6.js",
+    "name": "UserList",
+    "src": "Modules/User/resources/js/Pages/UserList.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx",
+      "_AppLayout-CVUljdg3.js"
+    ]
+  },
+  "_AppLayout-CVUljdg3.js": {
+    "file": "assets/AppLayout-CVUljdg3.js",
+    "name": "AppLayout",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "_TaskPanel-BWDcJOkR.js": {
+    "file": "assets/TaskPanel-BWDcJOkR.js",
+    "name": "TaskPanel",
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
   "resources/css/app.css": {
-    "file": "assets/app-BO3pprCO.css",
+    "file": "assets/app-FTMguOh8.css",
     "src": "resources/css/app.css",
     "isEntry": true,
     "name": "app",
@@ -9,9 +321,41 @@
     ]
   },
   "resources/js/app.jsx": {
-    "file": "assets/app-DH31Egbk.js",
+    "file": "assets/app-ycTynVm7.js",
     "name": "app",
     "src": "resources/js/app.jsx",
-    "isEntry": true
+    "isEntry": true,
+    "dynamicImports": [
+      "Modules/Activity/resources/js/Pages/ActivityFeed.jsx",
+      "Modules/Api/resources/js/Pages/ApiDocs.jsx",
+      "Modules/Auth/resources/js/Pages/ForgotPassword.jsx",
+      "Modules/Auth/resources/js/Pages/Login.jsx",
+      "Modules/Auth/resources/js/Pages/Register.jsx",
+      "Modules/Auth/resources/js/Pages/ResetPassword.jsx",
+      "Modules/Auth/resources/js/Pages/TwoFactor.jsx",
+      "Modules/Company/resources/js/Pages/CompanyDetail.jsx",
+      "Modules/Company/resources/js/Pages/CompanyList.jsx",
+      "Modules/Contact/resources/js/Pages/ContactDetail.jsx",
+      "Modules/Contact/resources/js/Pages/ContactImport.jsx",
+      "Modules/Contact/resources/js/Pages/ContactList.jsx",
+      "Modules/Contact/resources/js/Pages/ContactTrash.jsx",
+      "Modules/Core/resources/js/Pages/Dashboard.jsx",
+      "Modules/Core/resources/js/Pages/GeneralSettings.jsx",
+      "Modules/Core/resources/js/Pages/Onboarding.jsx",
+      "Modules/Core/resources/js/Pages/Profile.jsx",
+      "Modules/Core/resources/js/Pages/Trash.jsx",
+      "Modules/Deal/resources/js/Pages/DealDetail.jsx",
+      "Modules/Deal/resources/js/Pages/DealTrash.jsx",
+      "Modules/Deal/resources/js/Pages/Pipeline.jsx",
+      "Modules/Lead/resources/js/Pages/LeadDetail.jsx",
+      "Modules/Lead/resources/js/Pages/LeadImport.jsx",
+      "Modules/Lead/resources/js/Pages/LeadList.jsx",
+      "Modules/Lead/resources/js/Pages/LeadTrash.jsx",
+      "Modules/Report/resources/js/Pages/ReportDashboard.jsx",
+      "Modules/Task/resources/js/Pages/MyTasks.jsx",
+      "Modules/User/resources/js/Pages/RoleForm.jsx",
+      "Modules/User/resources/js/Pages/RoleList.jsx",
+      "Modules/User/resources/js/Pages/UserList.jsx"
+    ]
   }
 }

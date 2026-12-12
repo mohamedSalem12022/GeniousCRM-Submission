@@ -20,10 +20,7 @@ createInertiaApp({
      * Constructs the exact module path and returns the component.
      */
     resolve: (name) => {
-        const pages = import.meta.glob(
-            '../../Modules/*/resources/js/Pages/**/*.jsx',
-            { eager: true }
-        );
+        const pages = import.meta.glob('../../Modules/*/resources/js/Pages/**/*.jsx');
 
         // Split "Auth/Login" → module="Auth", page="Login"
         const [module, ...rest] = name.split('/');
@@ -37,7 +34,7 @@ createInertiaApp({
             );
         }
 
-        return pages[key];
+        return pages[key]();
     },
 
     setup({ el, App, props }) {
